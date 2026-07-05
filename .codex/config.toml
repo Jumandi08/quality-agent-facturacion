@@ -1,0 +1,6 @@
+[mcp_servers.semgrep]
+command = "semgrep"
+args = ["mcp"]
+
+[mcp_servers.semgrep.env]
+SEMGREP_APP_TOKEN = "db80e0991f00dddc6df173a6af180d39e781e5950c98825800a150565f9c8bf1"
